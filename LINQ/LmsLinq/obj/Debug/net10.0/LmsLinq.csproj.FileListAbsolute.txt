@@ -1,0 +1,17 @@
+C:\Users\de\source\repos\LINQ\LmsLinq\bin\Debug\net10.0\LmsLinq.exe
+C:\Users\de\source\repos\LINQ\LmsLinq\bin\Debug\net10.0\LmsLinq.deps.json
+C:\Users\de\source\repos\LINQ\LmsLinq\bin\Debug\net10.0\LmsLinq.runtimeconfig.json
+C:\Users\de\source\repos\LINQ\LmsLinq\bin\Debug\net10.0\LmsLinq.runtimeconfig.dev.json
+C:\Users\de\source\repos\LINQ\LmsLinq\bin\Debug\net10.0\LmsLinq.dll
+C:\Users\de\source\repos\LINQ\LmsLinq\bin\Debug\net10.0\LmsLinq.pdb
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.AssemblyInfoInputs.cache
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.AssemblyInfo.cs
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.csproj.CoreCompileInputs.cache
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.sourcelink.json
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.dll
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\refint\LmsLinq.dll
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.pdb
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.genruntimeconfig.cache
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\ref\LmsLinq.dll
+C:\Users\de\source\repos\LINQ\LmsLinq\obj\Debug\net10.0\LmsLinq.csproj.Up2Date
